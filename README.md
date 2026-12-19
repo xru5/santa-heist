@@ -1,8 +1,8 @@
 # Santa Heist (beta)
 
 Sneak into houses, steal the presents, fence them at the pawn shop, and climb the Naughty List
-before dawn. Rocket sleighs, the Santa Sucker, snowball launchers and bot Santas trying to beat you to it.
-Play solo or with up to 7 friends online.
+before dawn. Rocket sleighs, the Santa Sucker and snowball launchers, in a 12-Santa town where every
+other Santa is out to beat you to it. Play solo or party up with your Steam friends.
 
 This is a **closed beta for friends**. Expect bugs, and please report them.
 
@@ -15,24 +15,21 @@ This is a **closed beta for friends**. Expect bugs, and please report them.
 
 Windows 10/11, 64-bit. A gaming GPU is recommended.
 
-## Discord sign-in
+## Steam and friends
 
-On first launch, click **Sign in with Discord**. Your browser opens Discord's own page. Approve it
-and your Discord name and picture show up in the game. The game only asks for your basic profile
-(the `identify` scope). It never sees your password, email or messages. You can also play as a guest.
+Santa Heist uses **Steam** for your name, picture, friends and parties. Have Steam open and signed in
+(it's free, you don't need to buy anything). While the beta runs on Steam's test app, Steam will show
+you as playing **"Spacewar"**. That's normal.
 
-## Playing with friends
-
-Online play goes through **Steam**, so have Steam open and signed in (it's free, you don't need to buy anything).
-While the beta runs on Steam's test app, Steam will show you as playing **"Spacewar"**. That's normal.
-
-- **Host:** in the lobby click **HOST FOR FRIENDS**. You start in the Santa ship. Press **I** to invite
-  Steam friends, then press **Enter** to start once everyone is aboard.
-- **Friends:** accept the Steam invite, or click **JOIN FRIENDS** in the lobby and pick the host's town.
-- Friends take over bot Santas, so the town still has a full Naughty List. Join before the host presses
-  start. Late joiners have to wait for the next match.
-- If the host quits, the match ends for everyone.
-- No Steam? **HOST FOR FRIENDS** and **JOIN FRIENDS** still work for PCs on the same home network.
+- Press **Esc** for **FRIENDS**. It lists your Steam friends. **ADD FRIENDS** opens Steam's friends page.
+- **INVITE** a friend to your party. They get a Steam invite, and their lineup shows up next to you.
+  Friends who are already in Santa Heist with a party show a **JOIN** button instead.
+- The **party leader** picks the mode and presses **PLAY**. Everyone in the party is pulled into the same
+  match, and the Santa ship takes off once the whole party is aboard.
+- Parties go up to 4. Every match has 12 Santas. Empty spots are filled by AI players, who rob houses
+  and shops and get chased by the cops just like you.
+- Both of you need the game running before an invite works (the invite can't start it for you).
+- No Steam? You can still play solo.
 
 ## Updates
 
