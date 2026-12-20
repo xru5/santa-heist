@@ -51,6 +51,9 @@ installs it and reopens by itself.
 | M | big map |
 | Esc | menu and settings |
 
+Drop-in: the Santa ship flies across town at the start of each night. Press **Space** to drop out
+anywhere along its route (the minimap shows where it's heading). Anyone still aboard is dropped at the far edge.
+
 Sleigh: W/S throttle, A/D steer, Shift boost, Space rocket lift, E to get out.
 
 ## Uninstall
